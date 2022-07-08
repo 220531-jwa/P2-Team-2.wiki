@@ -27,6 +27,6 @@
 * Spruce up the test plan.
 
 ### Roadblocks: 
-* We are still not too sure on the test-driven work-flow. 
+* We are still not too sure on the test-driven work-flow.
 
 
