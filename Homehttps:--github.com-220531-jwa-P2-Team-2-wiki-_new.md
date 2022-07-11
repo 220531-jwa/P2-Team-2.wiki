@@ -13,6 +13,7 @@
 * What is test plan???????????????????????
 * At what point in the BDD process does the database come in?
 
+
 # Day 3: July 8
 
 ### Yesterday: 
@@ -29,4 +30,34 @@
 ### Roadblocks: 
 * We are still not too sure on the test-driven work-flow.
 
+
+# Day 4: July 11
+## Kevin:
+   ### Yesterday: Reviewed some changes.
+
+   ### Today: Begin development, keep adding tests as we go.
+
+   ### Roadblocks: Not enough test coverage yet, but TDD was beneficial for planning development.
+
+
+## Jude:
+   ### Yesterday: Created skeleton classes for User Service, UserDAO, User model, as well as the ConnectionUtility. 
+    
+   ### Today: Start actually running tests, and thus write the code that the tests need to run. 
+ 
+   ### Roadblocks: Still feel kind of directionless, not sure if I am doing things in the correct order.
+
+## Evan:
+   ### Yesterday: Created Skeleton classes and tests for our Builds object.  
+
+   ### Today: More tests, implementation for tests.
+
+   ### Roadblocks: Feel like we need more test coverage.
+
+## Mohamed:
+   ### Yesterday: Reviewed our ongoing changes.  
+  
+   ### Today: Tests.
+
+   ### Roadblocks: None!
 
