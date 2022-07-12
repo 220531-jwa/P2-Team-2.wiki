@@ -70,7 +70,7 @@
    - Roadblocks: None.
 
 ### Mohamed:
-   - Yesterday:
-   - Today:
-   - Roadblocks:
+   - Yesterday: None.
+   - Today: Finishing up test case documenting.
+   - Roadblocks: None.
 
