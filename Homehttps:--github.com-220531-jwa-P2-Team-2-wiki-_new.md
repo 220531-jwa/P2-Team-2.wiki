@@ -52,3 +52,25 @@
    - Today: Tests.
    - Roadblocks: None!
 
+# Day 5: July 12
+
+### Kevin:
+   - Yesterday:
+   - Today:
+   - Roadblocks:
+
+### Jude:
+   - Yesterday:  Finished implementing the Cucumber/Selenium tests for logins. This required some HTML and JS too.
+   - Today:      Added more to the HTML beyond the login page, finished the test for create account. Did some work on implementing CreateBuild feature                                             
+   - Roadblocks: My own lack of energy.
+
+### Evan:
+   - Yesterday:
+   - Today:
+   - Roadblocks:
+
+### Mohamed:
+   - Yesterday:
+   - Today:
+   - Roadblocks:
+
