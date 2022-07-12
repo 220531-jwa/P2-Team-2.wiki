@@ -65,9 +65,9 @@
    - Roadblocks: My own lack of energy.
 
 ### Evan:
-   - Yesterday:
-   - Today:
-   - Roadblocks:
+   - Yesterday: Added base implementation to Build service and DAO classes.
+   - Today: Add more implementation to Build layers as work on CreateBuild feature.
+   - Roadblocks: None.
 
 ### Mohamed:
    - Yesterday:
