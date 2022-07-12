@@ -55,9 +55,9 @@
 # Day 5: July 12
 
 ### Kevin:
-   - Yesterday:
-   - Today:
-   - Roadblocks:
+   - Yesterday: Began Part Search Implementation, some DAO methods
+   - Today: Part Search Testing
+   - Roadblocks: Lots of refactoring as the project progresses
 
 ### Jude:
    - Yesterday:  Finished implementing the Cucumber/Selenium tests for logins. This required some HTML and JS too.
