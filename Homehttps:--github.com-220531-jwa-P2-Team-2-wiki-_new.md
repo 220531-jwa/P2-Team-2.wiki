@@ -74,3 +74,28 @@
    - Today: Finishing up test case documenting.
    - Roadblocks: None.
 
+# Day 6: July 13
+
+### Kevin:
+   - Yesterday: Finished Part Feature, PartDAO, PartService.
+   - Today: PartService Junit tests, PartSerch frontend.
+   - Roadblocks: Roadblocks: Limited/no integration yet.
+
+
+### Jude:
+   - Yesterday: Finished most of the Login/Create Account functionality; Started to sketch out the home-page's JS function to populate table of user's                    builds 
+   - Today: Finish up homepage JS functionality of fetching the user's builds on login.                                                   
+   - Roadblocks: Making sure my code matches up my team's when writing different parts that build off each other.
+
+### Evan:
+   - Yesterday: Started working on frontend for CreateBuild feature
+   - Today: Try to finish CreateBuild feature (and pass tests)
+   - Roadblocks: None
+
+### Mohamed:
+   - Yesterday: Test case document.
+   - Today: Finish Test case document, some backend.
+   - Roadblocks: Merge conflicts.
+
+
+
