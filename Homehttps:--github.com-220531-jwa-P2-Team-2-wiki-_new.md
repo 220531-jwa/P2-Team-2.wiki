@@ -117,6 +117,6 @@
    - Roadblocks: Helping others too much :)
 
 ### Mohamed:
-   - Yesterday:
-   - Today:
-   - Roadblocks:
+   - Yesterday: Creating a method for userbuilds
+   - Today: Finishing up the method
+   - Roadblocks: How to execute the method
