@@ -98,4 +98,25 @@
    - Roadblocks: Merge conflicts.
 
 
+# Day 7: July 14
 
+### Kevin:
+   - Yesterday: Mashup of a few different sections
+   - Today: Finish Part backend including tests, hopefully more as time is getting low
+   - Roadblocks: Not focusing as much as I need to be
+
+### Jude:
+   - Yesterday: Started work on front-end of Part Search feature (html, js, javalin-endpoints and controller layer).
+                Begun some peer-review of Parts tests (which I did not code).
+   - Today: Will need to explore the exact results of sending empty or 'null' query params to controller, to get the search method(s) working safely.          
+   - Roadblocks: Integrating the work of multiple team members in a way that doesn't overwrite or accidentally reinvent wheels.
+
+### Evan:
+   - Yesterday: Did some more work on JS for CreateBuild feature and helped Mohamed with setting up his project
+   - Today: Try to finish CreateBuild feature
+   - Roadblocks: Helping others too much :)
+
+### Mohamed:
+   - Yesterday:
+   - Today:
+   - Roadblocks:
