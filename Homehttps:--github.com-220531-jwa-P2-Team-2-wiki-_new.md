@@ -139,7 +139,7 @@
 
 ### Evan:
    - Yesterday: Finished implementation of CreateBuild feature and worked on fixing selenium test
-   - Today: Finish fixing test, work on presentation, testing docs, and logging, then maybe attempt webhosting
+   - Today: Finish fixing test, work on presentation and logging, then maybe attempt webhosting
    - Roadblocks: Selenium test for CreateBuild is bugging out
 
 ### Mohamed:
