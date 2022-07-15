@@ -124,9 +124,9 @@
 # Day 8: July 15
 
 ### Kevin:
-   - Yesterday:
-   - Today: 
-   - Roadblocks: 
+   - Yesterday: Peer Reviews 
+   - Today: editBuild page & script
+   - Roadblocks: running low on time
 
 ### Jude:
    - Yesterday: Finishing touches on many different features.
