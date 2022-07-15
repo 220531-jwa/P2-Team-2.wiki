@@ -120,3 +120,29 @@
    - Yesterday: Creating a method for userbuilds
    - Today: Finishing up the method
    - Roadblocks: How to execute the method
+
+# Day 8: July 15
+
+### Kevin:
+   - Yesterday:
+   - Today: 
+   - Roadblocks: 
+
+### Jude:
+   - Yesterday: Finishing touches on many different features.
+   - Today:     Get MVP working, work on slideshow thing. Make an attempt on the webhosting.
+   - Roadblocks:
+* *  Strange Github issues where old problems reappear (file name case changes being reverted)
+                
+* *   Some Cucumber tests refuse to work for reasons we do not understand; the links they click are the same as in other tests that work.
+
+
+### Evan:
+   - Yesterday: 
+   - Today: 
+   - Roadblocks: 
+
+### Mohamed:
+   - Yesterday: 
+   - Today:
+   - Roadblocks: 
