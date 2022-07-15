@@ -138,9 +138,9 @@
 
 
 ### Evan:
-   - Yesterday: 
-   - Today: 
-   - Roadblocks: 
+   - Yesterday: Finished implementation of CreateBuild feature and worked on fixing selenium test
+   - Today: Finish fixing test, work on presentation and testing docs, attempt webhosting
+   - Roadblocks: Selenium test for CreateBuild is bugging out
 
 ### Mohamed:
    - Yesterday: 
