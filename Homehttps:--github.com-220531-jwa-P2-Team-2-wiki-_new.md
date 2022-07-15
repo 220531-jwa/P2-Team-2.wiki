@@ -143,6 +143,6 @@
    - Roadblocks: Selenium test for CreateBuild is bugging out
 
 ### Mohamed:
-   - Yesterday: 
-   - Today:
-   - Roadblocks: 
+   - Yesterday: Method for getOtherUserBuilds
+   - Today: Adding more stuff to the service and adding a DAO Layer
+   - Roadblocks: None so far
